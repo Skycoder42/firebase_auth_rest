@@ -1,6 +1,6 @@
 include: package:dart_test_tools/package.yaml
 plugins:
-  dart_test_tools: ^8.4.3
+  dart_test_tools: ^8.4.4
 analyzer:
   exclude:
     - "**/*.g.dart"
